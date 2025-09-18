@@ -1,1 +1,2 @@
 archivo
+Archivo de prueba
